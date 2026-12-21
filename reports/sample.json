@@ -1,0 +1,1643 @@
+{
+ "sample": true,
+ "business": {
+  "name": "Copperline Plumbing",
+  "kind": "plumbers",
+  "trade": "emergency plumbing",
+  "city": "Austin, TX"
+ },
+ "run": {
+  "dates": "December 8 and 9, 2026",
+  "from": "Austin, TX",
+  "tries": 3
+ },
+ "engines": [
+  "ChatGPT",
+  "Google AI Overviews",
+  "Google AI Mode",
+  "Gemini",
+  "Perplexity"
+ ],
+ "questions": [
+  {
+   "text": "Who is the best emergency plumber in Austin?",
+   "kind": "long"
+  },
+  {
+   "text": "emergency plumber austin",
+   "kind": "short"
+  },
+  {
+   "text": "Who fixes slab leaks in South Austin?",
+   "kind": "long"
+  },
+  {
+   "text": "plumber near me open now",
+   "kind": "short"
+  },
+  {
+   "text": "Which Austin plumber is best for old houses with cast-iron pipes?",
+   "kind": "long"
+  },
+  {
+   "text": "24 hour plumber 78704",
+   "kind": "short"
+  },
+  {
+   "text": "My kitchen sink is backing up. Who can come today in Austin?",
+   "kind": "long"
+  },
+  {
+   "text": "licensed plumber austin reviews",
+   "kind": "short"
+  },
+  {
+   "text": "tankless water heater installer austin",
+   "kind": "short"
+  },
+  {
+   "text": "How much does a water heater replacement cost in Austin, and who should I call?",
+   "kind": "long"
+  }
+ ],
+ "answers": [
+  {
+   "e": 0,
+   "q": 0,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 0,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 0,
+   "try": 3,
+   "named": [
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 1,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 1,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 1,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 2,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 2,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 2,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 3,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 3,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 3,
+   "try": 3,
+   "named": [
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 4,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 4,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 4,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 5,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 5,
+   "try": 2,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 5,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 6,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 6,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 6,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 7,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 7,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 7,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 8,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 8,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 8,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 9,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 0,
+   "q": 9,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 0,
+   "q": 9,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 0,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 1,
+   "q": 0,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 0,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 1,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 1,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 1,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 2,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 2,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 2,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 3,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 3,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 3,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 4,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 4,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 4,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 5,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 5,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 5,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 1,
+   "q": 6,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Copperline Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 6,
+   "try": 2,
+   "named": [
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 6,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 7,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 7,
+   "try": 2,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 1,
+   "q": 7,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 8,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 8,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 8,
+   "try": 3,
+   "named": [
+    "Capitol City Drain Works",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 9,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 9,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 1,
+   "q": 9,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 0,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 0,
+   "try": 2,
+   "named": [
+    "Sixth Street Plumbing",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 0,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 1,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 1,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 1,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 2,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Copperline Plumbing",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 2,
+   "try": 2,
+   "named": [
+    "Capitol City Drain Works",
+    "Lakeview Rooter Co.",
+    "Copperline Plumbing"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 2,
+   "try": 3,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 3,
+   "try": 1,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 3,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 3,
+   "try": 3,
+   "named": [
+    "Pecan Grove Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 4,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 4,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 4,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 5,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 5,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 5,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 6,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 6,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 6,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 7,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 7,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 7,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 8,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 8,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 8,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Pecan Grove Plumbing",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 9,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 2,
+   "q": 9,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air",
+    "Red Oak Plumbing Co.",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 2,
+   "q": 9,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 0,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 0,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 0,
+   "try": 3,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 3,
+   "q": 1,
+   "try": 1,
+   "named": [
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 1,
+   "try": 2,
+   "named": [
+    "Pecan Grove Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 3,
+   "q": 1,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 2,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 2,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 2,
+   "try": 3,
+   "named": [
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works",
+    "Bluebonnet Pipe & Drain",
+    "Pecan Grove Plumbing",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 3,
+   "q": 3,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 3,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 3,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 4,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 4,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 4,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 5,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 5,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 5,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 6,
+   "try": 1,
+   "named": [
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 3,
+   "q": 6,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 6,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 7,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 7,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 7,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 8,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Bluebonnet Pipe & Drain",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 3,
+   "q": 8,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 8,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Hill Country Plumbing & Air",
+    "Copperline Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 9,
+   "try": 1,
+   "named": [
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 9,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 3,
+   "q": 9,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 0,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 0,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 0,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 1,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 1,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 1,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 2,
+   "try": 1,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 2,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 2,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Pecan Grove Plumbing",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 3,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 3,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 3,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 4,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Sixth Street Plumbing",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 4,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 4,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 5,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 5,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Red Oak Plumbing Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 5,
+   "try": 3,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 6,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 6,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 6,
+   "try": 3,
+   "named": [
+    "Capitol City Drain Works",
+    "Sixth Street Plumbing"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 7,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  },
+  {
+   "e": 4,
+   "q": 7,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Bluebonnet Pipe & Drain"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 7,
+   "try": 3,
+   "named": [
+    "Capitol City Drain Works",
+    "Sixth Street Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 8,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works",
+    "Pecan Grove Plumbing",
+    "Hill Country Plumbing & Air"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 8,
+   "try": 2,
+   "named": [
+    "Lakeview Rooter Co.",
+    "Mesa Verde Plumbers"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 8,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co.",
+    "Sixth Street Plumbing",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 9,
+   "try": 1,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 9,
+   "try": 2,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Capitol City Drain Works"
+   ]
+  },
+  {
+   "e": 4,
+   "q": 9,
+   "try": 3,
+   "named": [
+    "Bluebonnet Pipe & Drain",
+    "Lakeview Rooter Co."
+   ]
+  }
+ ],
+ "snapshot": {
+  "e": 0,
+  "q": 0,
+  "try": 1,
+  "at": "2026-12-09T10:42:00-06:00",
+  "tz": "America/Chicago",
+  "excerpt": "Here are three well-reviewed emergency plumbers in Austin that can usually come the same day. All three are licensed in Texas, answer the phone around the clock and cover most of the city.",
+  "image": null,
+  "imageAlt": ""
+ },
+ "context": [
+  {
+   "text": "45% of Americans asked AI to find a local business in the past year, up from 6% the year before.",
+   "source": "BrightLocal, 2026",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+  },
+  {
+   "text": "About half of U.S. adults now use AI chatbots like ChatGPT.",
+   "source": "Pew Research Center, 2026",
+   "url": "https://www.pewresearch.org/chart/about-half-of-u-s-adults-now-use-ai-chatbots-up-from-a-third-in-2024/"
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Copperline Plumbing",
+   "Lakeview Rooter Co.",
+   "Bluebonnet Pipe & Drain",
+   "Sixth Street Plumbing"
+  ],
+  "rows": [
+   {
+    "label": "Google reviews",
+    "values": [
+     41,
+     386,
+     212,
+     167
+    ]
+   },
+   {
+    "label": "New reviews in the last 30 days",
+    "values": [
+     1,
+     21,
+     9,
+     6
+    ]
+   },
+   {
+    "label": "Website pages about one service or one area",
+    "values": [
+     5,
+     34,
+     27,
+     12
+    ]
+   },
+   {
+    "label": "Main listings that match their website",
+    "values": [
+     "2 of 6",
+     "6 of 6",
+     "5 of 6",
+     "6 of 6"
+    ]
+   },
+   {
+    "label": "Local “best plumber” guides that name them",
+    "values": [
+     0,
+     4,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ "fixes": [
+  {
+   "title": "Write a page for every service and area you cover",
+   "why": "Lakeview has 34 pages like “Slab leak repair in South Austin”; you have 5. Business websites are the source AI answers cite most.",
+   "effort": "About two weeks"
+  },
+  {
+   "title": "Ask for a review after every job",
+   "why": "You got 1 new Google review in the last 30 days; Lakeview got 21. A steady flow of new reviews counts for more than the total.",
+   "effort": "Ten minutes a day"
+  },
+  {
+   "title": "Make your name, phone and hours match everywhere",
+   "why": "Only 2 of your 6 main listings match your website. AI reads these sites to learn about you, so give it one clear answer.",
+   "effort": "One afternoon"
+  },
+  {
+   "title": "Get into the local “best plumber” guides",
+   "why": "Sixth Street Plumbing is named in 5 of them; you are in none. AI answers often lean on these lists.",
+   "effort": "A few weeks of asking"
+  },
+  {
+   "title": "Say plainly when you can come",
+   "why": "Questions like “Who can come today?” go to businesses whose sites say “same day” and “24 hours” in plain words. Yours doesn’t yet.",
+   "effort": "One hour"
+  }
+ ],
+ "contact": {
+  "email": "owner@oncewhile.com",
+  "subject": "My AI report"
+ },
+ "sources": [
+  {
+   "text": "BrightLocal, Local Consumer Review Survey 2026",
+   "url": "https://www.brightlocal.com/research/local-consumer-review-survey/"
+  },
+  {
+   "text": "Pew Research Center, About half of U.S. adults now use AI chatbots (2026)",
+   "url": "https://www.pewresearch.org/chart/about-half-of-u-s-adults-now-use-ai-chatbots-up-from-a-third-in-2024/"
+  },
+  {
+   "text": "BrightLocal, Local AI visibility study",
+   "url": "https://www.brightlocal.com/research/local-ai-visibility-study/"
+  },
+  {
+   "text": "Whitespark, Local Search Ranking Factors 2026",
+   "url": "https://whitespark.ca/local-search-ranking-factors/"
+  }
+ ]
+}

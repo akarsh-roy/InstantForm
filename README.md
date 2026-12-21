@@ -1,20 +1,39 @@
-# InstantForm { I am teaching myself GTM & GA }
+# OnceWhile AI report
 
-A small responsive contact form that collects an email address, country calling code, and contact number, then appends submissions to a Google Sheet using Google Apps Script.
+A small website that shows a local business how often AI assistants name it, and who they name instead. I built it in December 2026 for my own project, OnceWhile.
 
-## Connect it to Google Sheets
+> **Demo only.** This service isn't on offer now. The form sends nothing, and every business in the sample report is made up.
 
-1. Create a Google Sheet. Copy its ID from the URL: `https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit`.
-2. In the sheet, open **Extensions → Apps Script**. Replace the editor contents with [`Code.gs`](Code.gs), then save.
-3. In Apps Script, open **Project Settings → Script properties → Add script property**. Set the property name to `SPREADSHEET_ID` and its value to your sheet ID. Save it.
-4. Select **Deploy → New deployment**, choose **Web app**, set **Execute as** to **Me**, and set **Who has access** to **Anyone**. Deploy and authorize the requested access.
-5. Copy the web app URL (it ends in `/exec`). In [`index.html`](index.html), replace `PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE` with that URL. Commit the change.
-6. The first successful submission creates a `Responses` tab with headers and adds each new submission as a row. Check that tab to verify receipt.
+## The three pages
 
-The web app needs public access so the form can submit without visitors signing in. Keep the spreadsheet private; do not put its ID or credentials in the webpage. Anyone who obtains the deployed web app URL can submit to it, so treat that URL as public and review/clean up submissions as needed. The page uses a basic honeypot and server-side validation, not a full anti-spam service.
+| Page | What it does |
+|---|---|
+| [`index.html`](index.html) | A landing page that plays like a short film |
+| [`start.html`](start.html) | The form to ask for a report. It checks what you type but doesn't send it |
+| [`report.html`](report.html) | The finished report: how often each business is named, a comparison table and five fixes |
 
-## Publish the webpage free
+## How the report works
 
-The repository is currently private. GitHub Pages is available for free from a **public** repository; publishing from a private repository requires an eligible paid plan. To publish at no cost, change this repository to public in **Settings → General → Danger Zone → Change repository visibility**, then go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, and save. GitHub will show the live URL after deployment. Alternatively, keep the repository private and use another static host's free tier.
+Each report is one data file, like [`reports/sample.json`](reports/sample.json). It lists every answer an AI assistant gave and the businesses that answer named. The page counts its numbers from that list.
 
-Until you configure the Apps Script URL and deploy the page, the form will display a setup message rather than send details.
+The sample covers five assistants: ChatGPT, Google AI Overviews, Google AI Mode, Gemini and Perplexity.
+
+## Run it
+
+It's plain HTML, CSS and JavaScript, with nothing to install:
+
+```bash
+python3 -m http.server 4175
+```
+
+Then open http://localhost:4175. Opening the files directly won't load the report.
+
+## Sources
+
+- 6% of Americans used AI to find a local business in 2025, and 45% in 2026: [BrightLocal, Local Consumer Review Survey](https://www.brightlocal.com/research/local-consumer-review-survey/)
+- About half of U.S. adults use AI chatbots: [Pew Research Center, 2026](https://www.pewresearch.org/chart/about-half-of-u-s-adults-now-use-ai-chatbots-up-from-a-third-in-2024/)
+
+## Related
+
+- [AI Visibility Tracker](https://github.com/akarsh-roy/ai-visibility-tracker): collects AI answers in a Google Sheet
+- [AEO playbook](https://github.com/akarsh-roy/aeo-playbook): how to get a business recommended by AI
