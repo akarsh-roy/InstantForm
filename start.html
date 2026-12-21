@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Free report | OnceWhile</title>
+<meta name="claude:search" content="The free report request page for OnceWhile, laid out as an open two-page spread with a thin blue line in the gutter. The left page says what the report checks: 5 AI engines, 10 questions customers ask, 150 answers read. The right page asks for business name, city, what you do, email and an optional phone number, then confirms and links to a sample report. White pages on grey by day, dark pages at night.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Get a free report on how often ChatGPT, Google and Perplexity recommend your business when locals ask.">
+<meta name="theme-color" content="#E6E7EC">
+<script src="assets/clock.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="page-start">
+<header class="top">
+  <a class="mark" href="index.html" aria-label="once while, home">once<span class="mark__line" aria-hidden="true"></span>while</a>
+</header>
+
+<div class="spine-static" aria-hidden="true"></div>
+
+<main class="start">
+  <div class="spread">
+    <section class="leaf leaf--left" aria-labelledby="start-title">
+      <div class="intro">
+        <h1 id="start-title">Your free AI report</h1>
+        <p class="lede">Tell us about your business. We’ll ask ChatGPT, Google and Perplexity what your customers ask, and show you who they name.</p>
+      </div>
+      <table class="recap">
+        <caption class="vh">What the report checks</caption>
+        <tbody>
+          <tr><th scope="row">AI engines</th><td><span class="n n1">5</span></td></tr>
+          <tr><th scope="row">Questions your customers ask</th><td><span class="n n2">10</span></td></tr>
+          <tr><th scope="row">Answers we read</th><td><span class="n n3">150</span></td></tr>
+        </tbody>
+      </table>
+      <p class="folio" aria-hidden="true">1</p>
+    </section>
+
+    <div class="leaf leaf--right">
+      <form class="form" id="start-form" action="#" method="post" aria-labelledby="start-title" novalidate>
+        <div class="field">
+          <label for="business">Business name</label>
+          <input id="business" name="business" type="text" autocomplete="organization" required placeholder="Copperline Plumbing" aria-describedby="business-error">
+          <p class="field__error" id="business-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" autocomplete="address-level2" required placeholder="Austin, TX" aria-describedby="city-error">
+          <p class="field__error" id="city-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="trade">What you do</label>
+          <input id="trade" name="trade" type="text" required placeholder="Emergency plumbing" aria-describedby="trade-error">
+          <p class="field__error" id="trade-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required placeholder="you@yourbusiness.com" aria-describedby="email-error">
+          <p class="field__error" id="email-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number <span class="opt">Optional</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+1 512 555 0142" aria-describedby="phone-hint phone-error">
+          <p class="field__hint" id="phone-hint">Only to walk you through your report.</p>
+          <p class="field__error" id="phone-error" hidden></p>
+        </div>
+
+        <button class="btn" type="submit"><span class="btn__label">Get my free report</span><span class="btn__line" aria-hidden="true"></span></button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="sent" id="sent" tabindex="-1" hidden>
+        <h2 id="sent-title">We’re on it</h2>
+        <p id="sent-live">We’re asking the AI engines about <strong class="sent-biz"></strong> now. Your report link goes to <strong class="sent-email"></strong>.</p>
+        <p id="sent-preview" hidden>This form isn’t connected yet, so nothing was sent. Once it is, the report link for <strong class="sent-biz"></strong> goes to <strong class="sent-email"></strong>.</p>
+        <a class="btn" href="report.html">See a sample report</a>
+        <button class="link-btn" type="button" id="again">Change your details</button>
+      </div>
+      <p class="folio" aria-hidden="true">2</p>
+    </div>
+  </div>
+</main>
+
+<script src="assets/start.js" defer></script>
+</body>
+</html>
