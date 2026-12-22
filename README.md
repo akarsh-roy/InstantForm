@@ -1,6 +1,6 @@
 # OnceWhile AI report
 
-A small website that shows a local business how often AI assistants name it, and who they name instead. I built it in December 2026 for my own project, OnceWhile.
+A small website that shows a local business how often AI assistants name it, and who they name instead. I built it in December 2026 as the first version of my own project, OnceWhile. [OnceWhile](https://oncewhile.com) now builds AI employees for founders in India.
 
 > **Demo only.** This service isn't on offer now. The form sends nothing, and every business in the sample report is made up.
 
